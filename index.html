@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andres-DLT · Laboratorio de Explicaciones Explorables</title>
+  <meta name="description" content="Seis demos científicas interactivas: IA transparente, consenso distribuido Raft, búsqueda vectorial HNSW 3D, iluminación global WebGL2, ciudades de repositorios y neuroevolución.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://andres-dlt.github.io/">
+  <meta property="og:title" content="Andres-DLT · Seis sistemas complejos, explicados en 30 segundos">
+  <meta property="og:description" content="Portafolio de demos interactivas construidas desde cero: Micro-GPT, Raft Chaos Lab, Vector Atlas 3D, Radiance Sand, Repo Metropolis y Criaturas Evolutivas.">
+  <meta property="og:image" content="https://andres-dlt.github.io/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Andres-DLT · Laboratorio de Explicaciones Explorables">
+  <meta name="twitter:description" content="Seis demos científicas interactivas para entender IA, consenso distribuido, iluminación global y neuroevolución en 30 segundos.">
+  <meta name="twitter:image" content="https://andres-dlt.github.io/assets/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#demo-grid" data-i18n="skipLink">Saltar al catálogo de demos</a>
+
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="https://andres-dlt.github.io/">
+        <span class="brand-badge" aria-hidden="true">AD</span>
+        <span class="brand-eyebrow" data-i18n="eyebrow">Andres-DLT · Portafolio Interactivo</span>
+      </a>
+      <div class="controls">
+        <button id="btn-lang" class="btn mono" type="button" aria-label="Cambiar idioma">EN</button>
+        <button id="btn-theme" class="btn" type="button" aria-label="Cambiar tema visual">Oscuro</button>
+        <a class="btn btn-ghost" href="https://github.com/Andres-DLT" target="_blank" rel="noopener noreferrer" data-i18n="githubProfile">Perfil en GitHub</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 data-i18n="heroTitle">Seis sistemas complejos, explicados en 30 segundos</h1>
+        <p class="hero-lead" data-i18n="heroLead">Demos interactivas construidas desde cero para entender cómo funcionan la inteligencia artificial, el consenso distribuido, la iluminación global y la evolución — tocando los experimentos en vivo.</p>
+      </section>
+
+      <nav id="filter-bar" class="filter-bar" aria-label="Filtrar demos por tema">
+        <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Todas (6)</button>
+        <button class="filter-pill" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">IA y Vectores</button>
+        <button class="filter-pill" type="button" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">Sistemas y Código</button>
+        <button class="filter-pill" type="button" data-filter="graphics" aria-pressed="false" data-i18n="filterGraphics">Gráficos y Vida Artificial</button>
+      </nav>
+
+      <section id="demo-grid" class="demo-grid" aria-live="polite"></section>
+
+      <section class="method-section" aria-labelledby="method-title">
+        <h2 id="method-title" data-i18n="methodTitle">Diseñadas para aprender tocando</h2>
+        <p class="method-lead" data-i18n="methodLead">Cada proyecto sigue el mismo estándar editorial e interactivo para que tanto un visitante curioso como un ingeniero saquen provecho desde el primer segundo.</p>
+        <div class="pillars">
+          <div class="pillar">
+            <h3 data-i18n="pillar1Title">Guiado vs. Laboratorio</h3>
+            <p data-i18n="pillar1Desc">Empieza con una vista enfocada y sin ruido; abre la telemetría completa y los controles expertos con un clic.</p>
+          </div>
+          <div class="pillar">
+            <h3 data-i18n="pillar2Title">Micro-experimentos en 1 clic</h3>
+            <p data-i18n="pillar2Desc">Cada lección configura un escenario vivo, explica qué mirar y te invita a romperlo con fichas desplegables.</p>
+          </div>
+          <div class="pillar">
+            <h3 data-i18n="pillar3Title">Cero magia oculta</h3>
+            <p data-i18n="pillar3Desc">Código cliente transparente en ES/EN, enlaces compartibles por URL, accesible por teclado y verificado con pruebas automáticas.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footerCopy">Construido por Andres-DLT · Todas las demos se ejecutan localmente en tu navegador.</span>
+      <a href="https://github.com/Andres-DLT" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">Ver repositorios en GitHub</a>
+    </footer>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
