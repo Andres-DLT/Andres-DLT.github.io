@@ -1,12 +1,14 @@
-import { DEMO_CATALOG, I18N } from './i18n.js';
+import { DEMO_CATALOG, REPO_CATALOG, I18N } from './i18n.js';
 
 const STORAGE_LANG = 'andres_dlt_portfolio_lang';
 const STORAGE_THEME = 'andres_dlt_portfolio_theme';
+const VALID_FILTERS = ['all', 'ai', 'systems', 'graphics', 'fullstack'];
 
 const state = {
   lang: 'es',
   theme: 'light',
-  filter: 'all'
+  filter: 'all',
+  query: ''
 };
 
 function readInitialLang() {
@@ -37,6 +39,11 @@ function syncUrl() {
     } else {
       url.searchParams.delete('cat');
     }
+    if (state.query.trim()) {
+      url.searchParams.set('q', state.query.trim());
+    } else {
+      url.searchParams.delete('q');
+    }
     history.replaceState(null, '', url.toString());
   } catch { /* ignore */ }
 }
@@ -53,32 +60,55 @@ function getTechLabel(id, t) {
   return map[id] || '';
 }
 
+function getCategoryLabel(cat, t) {
+  const map = {
+    ai: t.catLabel_ai,
+    systems: t.catLabel_systems,
+    graphics: t.catLabel_graphics,
+    fullstack: t.catLabel_fullstack
+  };
+  return map[cat] || cat;
+}
+
+function matchesSearch(haystack) {
+  const q = state.query.trim().toLowerCase();
+  if (!q) return true;
+  return haystack.toLowerCase().includes(q);
+}
+
 function renderCards() {
   const grid = document.getElementById('demo-grid');
   if (!grid) return;
   const t = I18N[state.lang];
   grid.innerHTML = '';
 
+  let visibleCount = 0;
   for (const item of DEMO_CATALOG) {
     const copy = t.demos[item.id];
+    const tech = getTechLabel(item.id, t);
+    const catOk = state.filter === 'all' || item.category === state.filter;
+    const searchOk = matchesSearch(`${item.id} ${copy.title} ${copy.subtitle} ${copy.see30s} ${tech} ${item.lang}`);
+    const visible = catOk && searchOk;
+    if (visible) visibleCount += 1;
+
     const card = document.createElement('article');
     card.className = 'demo-card';
     card.dataset.category = item.category;
     card.dataset.accent = item.accent;
     card.dataset.demoId = item.id;
-    card.hidden = state.filter !== 'all' && item.category !== state.filter;
+    card.hidden = !visible;
 
     const demoUrlWithLang = `${item.url}${copy.tryParams}`;
 
     card.innerHTML = `
       <a class="card-media" href="${demoUrlWithLang}" tabindex="-1" aria-hidden="true">
         <img src="${item.preview}" alt="${copy.alt}" width="960" height="540" loading="lazy">
-        <span class="card-tech">${getTechLabel(item.id, t)}</span>
+        <span class="card-tech">${tech}</span>
       </a>
       <div class="card-body">
         <div class="card-head">
           <div>
-            <h2 class="card-title"><a href="${demoUrlWithLang}">${copy.title}</a></h2>
+            <h3 class="card-title"><a href="${demoUrlWithLang}">${copy.title}</a></h3>
             <p class="card-sub">${copy.subtitle}</p>
           </div>
         </div>
@@ -95,6 +125,64 @@ function renderCards() {
     `;
     grid.appendChild(card);
   }
+
+  const featuredSection = document.getElementById('featured-section');
+  if (featuredSection) featuredSection.hidden = visibleCount === 0;
+  return visibleCount;
+}
+
+function renderRepos() {
+  const grid = document.getElementById('repo-grid');
+  if (!grid) return 0;
+  const t = I18N[state.lang];
+  grid.innerHTML = '';
+
+  let visibleCount = 0;
+  for (const item of REPO_CATALOG) {
+    const copy = t.repos[item.id];
+    const catLabel = getCategoryLabel(item.category, t);
+    const catOk = state.filter === 'all' || item.category === state.filter;
+    const searchOk = matchesSearch(`${item.name} ${copy.title} ${copy.desc} ${item.lang} ${catLabel}`);
+    const visible = catOk && searchOk;
+    if (visible) visibleCount += 1;
+
+    const card = document.createElement('article');
+    card.className = 'repo-card';
+    card.dataset.category = item.category;
+    card.dataset.repoId = item.id;
+    card.hidden = !visible;
+
+    card.innerHTML = `
+      <div class="repo-top">
+        <span class="repo-badge" data-cat="${item.category}">${catLabel}</span>
+        <span class="repo-lang mono">${item.lang}</span>
+      </div>
+      <h3 class="repo-title"><a href="${item.url}" target="_blank" rel="noopener noreferrer">${copy.title}</a></h3>
+      <p class="repo-slug mono">${item.name}</p>
+      <p class="repo-desc">${copy.desc}</p>
+      <div class="repo-actions">
+        <a class="btn btn-xs btn-primary" href="${item.url}" target="_blank" rel="noopener noreferrer">${t.openDemo} &rarr;</a>
+        <a class="btn btn-xs btn-ghost" href="${item.repoUrl}" target="_blank" rel="noopener noreferrer">${t.viewSource}</a>
+      </div>
+    `;
+    grid.appendChild(card);
+  }
+
+  const archiveSection = document.getElementById('archive-section');
+  if (archiveSection) archiveSection.hidden = visibleCount === 0;
+  return visibleCount;
+}
+
+function updateEmptyState(featuredVisible, reposVisible) {
+  const empty = document.getElementById('empty-state');
+  if (!empty) return;
+  empty.hidden = featuredVisible + reposVisible > 0;
+}
+
+function renderAll() {
+  const featuredVisible = renderCards();
+  const reposVisible = renderRepos();
+  updateEmptyState(featuredVisible, reposVisible);
 }
 
 function applyTranslations() {
@@ -112,6 +200,12 @@ function applyTranslations() {
   const filterBar = document.getElementById('filter-bar');
   if (filterBar) filterBar.setAttribute('aria-label', t.filterAria);
 
+  const search = document.getElementById('repo-search');
+  if (search) {
+    search.placeholder = t.searchPlaceholder;
+    search.setAttribute('aria-label', t.searchLabel);
+  }
+
   const btnLang = document.getElementById('btn-lang');
   if (btnLang) {
     btnLang.textContent = state.lang === 'es' ? 'EN' : 'ES';
@@ -124,7 +218,7 @@ function applyTranslations() {
     btnTheme.setAttribute('aria-label', t.themeLabel);
   }
 
-  renderCards();
+  renderAll();
 }
 
 function applyTheme() {
@@ -137,15 +231,13 @@ function applyTheme() {
 }
 
 function setFilter(cat) {
-  state.filter = cat;
+  state.filter = VALID_FILTERS.includes(cat) ? cat : 'all';
   document.querySelectorAll('.filter-pill').forEach((btn) => {
-    const active = btn.dataset.filter === cat;
+    const active = btn.dataset.filter === state.filter;
     btn.classList.toggle('is-active', active);
     btn.setAttribute('aria-pressed', String(active));
   });
-  document.querySelectorAll('.demo-card').forEach((card) => {
-    card.hidden = cat !== 'all' && card.dataset.category !== cat;
-  });
+  renderAll();
   syncUrl();
 }
 
@@ -154,12 +246,27 @@ function init() {
   state.theme = readInitialTheme();
   const params = new URLSearchParams(window.location.search);
   const qCat = params.get('cat');
-  if (['all', 'ai', 'systems', 'graphics'].includes(qCat)) {
+  if (VALID_FILTERS.includes(qCat)) {
     state.filter = qCat;
+  }
+  const qSearch = params.get('q');
+  if (qSearch) {
+    state.query = qSearch;
   }
 
   applyTheme();
   applyTranslations();
+
+  const search = document.getElementById('repo-search');
+  if (search) {
+    search.value = state.query;
+    search.addEventListener('input', () => {
+      state.query = search.value;
+      renderAll();
+      syncUrl();
+    });
+  }
+
   setFilter(state.filter);
 
   const btnLang = document.getElementById('btn-lang');

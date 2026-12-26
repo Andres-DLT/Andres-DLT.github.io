@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Andres-DLT · Laboratorio de Explicaciones Explorables</title>
-  <meta name="description" content="Seis demos científicas interactivas: IA transparente, consenso distribuido Raft, búsqueda vectorial HNSW 3D, iluminación global WebGL2, ciudades de repositorios y neuroevolución.">
+  <title>Andres-DLT · Laboratorio de Explicaciones Explorables y Repositorios</title>
+  <meta name="description" content="Portafolio con los 22 repositorios públicos de Andres-DLT: 6 demos científicas interactivas insignia y 16 proyectos de IA, RAG, gráficos, backend y full-stack.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andres-dlt.github.io/">
   <meta property="og:title" content="Andres-DLT · Seis sistemas complejos, explicados en 30 segundos">
-  <meta property="og:description" content="Portafolio de demos interactivas construidas desde cero: Micro-GPT, Raft Chaos Lab, Vector Atlas 3D, Radiance Sand, Repo Metropolis y Criaturas Evolutivas.">
+  <meta property="og:description" content="6 demos interactivas insignia y catálogo completo de 22 repositorios públicos con aplicación o demo en vivo.">
   <meta property="og:image" content="https://andres-dlt.github.io/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Andres-DLT · Laboratorio de Explicaciones Explorables">
-  <meta name="twitter:description" content="Seis demos científicas interactivas para entender IA, consenso distribuido, iluminación global y neuroevolución en 30 segundos.">
+  <meta name="twitter:description" content="6 demos interactivas insignia y catálogo completo de 22 repositorios públicos con demo en vivo.">
   <meta name="twitter:image" content="https://andres-dlt.github.io/assets/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,21 +38,44 @@
     <main>
       <section class="hero">
         <h1 data-i18n="heroTitle">Seis sistemas complejos, explicados en 30 segundos</h1>
-        <p class="hero-lead" data-i18n="heroLead">Demos interactivas construidas desde cero para entender cómo funcionan la inteligencia artificial, el consenso distribuido, la iluminación global y la evolución — tocando los experimentos en vivo.</p>
+        <p class="hero-lead" data-i18n="heroLead">Demos interactivas construidas desde cero para entender inteligencia artificial, consenso distribuido, iluminación global y evolución — más el catálogo completo de mis 22 repositorios públicos con demo en vivo.</p>
       </section>
 
-      <nav id="filter-bar" class="filter-bar" aria-label="Filtrar demos por tema">
-        <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Todas (6)</button>
-        <button class="filter-pill" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">IA y Vectores</button>
-        <button class="filter-pill" type="button" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">Sistemas y Código</button>
-        <button class="filter-pill" type="button" data-filter="graphics" aria-pressed="false" data-i18n="filterGraphics">Gráficos y Vida Artificial</button>
-      </nav>
+      <div class="toolbar">
+        <nav id="filter-bar" class="filter-bar" aria-label="Filtrar proyectos por tema">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Todos (22)</button>
+          <button class="filter-pill" type="button" data-filter="ai" aria-pressed="false" data-i18n="filterAi">IA y Vectores</button>
+          <button class="filter-pill" type="button" data-filter="systems" aria-pressed="false" data-i18n="filterSystems">Sistemas y Código</button>
+          <button class="filter-pill" type="button" data-filter="graphics" aria-pressed="false" data-i18n="filterGraphics">Gráficos y Vida Artificial</button>
+          <button class="filter-pill" type="button" data-filter="fullstack" aria-pressed="false" data-i18n="filterFullstack">Web y Full-Stack</button>
+        </nav>
+        <div class="search-wrap">
+          <input id="repo-search" class="search-input" type="search" placeholder="Buscar entre los 22 repositorios…" aria-label="Buscar repositorios por nombre o tecnología">
+        </div>
+      </div>
 
-      <section id="demo-grid" class="demo-grid" aria-live="polite"></section>
+      <section id="featured-section" class="catalog-section" aria-labelledby="featured-title">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="featuredEyebrow">Selección destacada · Explicaciones explorables</span>
+          <h2 id="featured-title" data-i18n="featuredTitle">Las 6 demos insignia</h2>
+        </div>
+        <div id="demo-grid" class="demo-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="archive-section" class="catalog-section archive-section" aria-labelledby="catalog-title">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="catalogEyebrow">Archivo completo en GitHub</span>
+          <h2 id="catalog-title" data-i18n="catalogTitle">Más proyectos y experimentos (16)</h2>
+          <p class="section-lead" data-i18n="catalogLead">Todos los demás repositorios públicos con aplicación o demo desplegada: RAG, tokenizadores, simulación, sistemas backend y aplicaciones web full-stack.</p>
+        </div>
+        <div id="repo-grid" class="repo-grid" aria-live="polite"></div>
+      </section>
+
+      <p id="empty-state" class="empty-state" hidden data-i18n="emptyState">Ningún proyecto coincide con ese filtro o búsqueda.</p>
 
       <section class="method-section" aria-labelledby="method-title">
         <h2 id="method-title" data-i18n="methodTitle">Diseñadas para aprender tocando</h2>
-        <p class="method-lead" data-i18n="methodLead">Cada proyecto sigue el mismo estándar editorial e interactivo para que tanto un visitante curioso como un ingeniero saquen provecho desde el primer segundo.</p>
+        <p class="method-lead" data-i18n="methodLead">Cada proyecto insignia sigue el mismo estándar editorial e interactivo para que tanto un visitante curioso como un ingeniero saquen provecho desde el primer segundo.</p>
         <div class="pillars">
           <div class="pillar">
             <h3 data-i18n="pillar1Title">Guiado vs. Laboratorio</h3>
@@ -71,8 +94,8 @@
     </main>
 
     <footer class="site-footer">
-      <span data-i18n="footerCopy">Construido por Andres-DLT · Todas las demos se ejecutan localmente en tu navegador.</span>
-      <a href="https://github.com/Andres-DLT" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">Ver repositorios en GitHub</a>
+      <span data-i18n="footerCopy">Construido por Andres-DLT · 22 repositorios públicos con demo en vivo.</span>
+      <a href="https://github.com/Andres-DLT" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">Ver perfil completo en GitHub</a>
     </footer>
   </div>
 
