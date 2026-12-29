@@ -161,11 +161,11 @@ export const REPO_CATALOG = [
     repoUrl: 'https://github.com/Andres-DLT/job-tracker'
   },
   {
-    id: 'certare',
-    name: 'certare',
+    id: 'hafek',
+    name: 'Hafek',
     category: 'fullstack',
     lang: 'TypeScript',
-    url: 'https://certare.web.app',
+    url: 'https://andres-dlt.github.io/hafek/',
     repoUrl: 'https://github.com/Andres-DLT/certare'
   },
   {
@@ -329,9 +329,9 @@ export const I18N = {
         title: 'Job Tracker',
         desc: 'Seguimiento de postulaciones, historial de entrevistas, tasas de respuesta y recordatorios con Next.js, PostgreSQL y Drizzle ORM.'
       },
-      'certare': {
-        title: 'Certare',
-        desc: 'Catálogo bilingüe de servicios con Angular, Firebase y Capacitor. Una sola base de código para web y app Android.'
+      'hafek': {
+        title: 'Hafek',
+        desc: 'Consultora tecnológica y agencia de IA. Catálogo bilingüe de servicios de desarrollo, pruebas e infraestructura para web y Android.'
       },
       'tctsrk': {
         title: 'TCTSRK',
@@ -495,9 +495,9 @@ export const I18N = {
         title: 'Job Tracker',
         desc: 'Track job applications, interview history, response rates, and reminders with Next.js, PostgreSQL, and Drizzle ORM.'
       },
-      'certare': {
-        title: 'Certare',
-        desc: 'A bilingual services catalog with Angular, Firebase, and Capacitor. One codebase powers the website and Android app.'
+      'hafek': {
+        title: 'Hafek',
+        desc: 'Technology consultancy and AI agency. Bilingual catalog of software engineering, testing and infrastructure services on the web and Android.'
       },
       'tctsrk': {
         title: 'TCTSRK',

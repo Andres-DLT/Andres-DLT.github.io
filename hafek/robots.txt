@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andres-dlt.github.io/hafek/sitemap.xml
