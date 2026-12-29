@@ -140,6 +140,7 @@ function renderRepos() {
   let visibleCount = 0;
   for (const item of REPO_CATALOG) {
     const copy = t.repos[item.id];
+    const targetUrl = item.id === 'hafek' ? new URL('/' + state.lang, item.url).href : item.url;
     const catLabel = getCategoryLabel(item.category, t);
     const catOk = state.filter === 'all' || item.category === state.filter;
     const searchOk = matchesSearch(`${item.name} ${copy.title} ${copy.desc} ${item.lang} ${catLabel}`);
@@ -157,12 +158,12 @@ function renderRepos() {
         <span class="repo-badge" data-cat="${item.category}">${catLabel}</span>
         <span class="repo-lang mono">${item.lang}</span>
       </div>
-      <h3 class="repo-title"><a href="${item.url}" target="_blank" rel="noopener noreferrer">${copy.title}</a></h3>
+      <h3 class="repo-title"><a href="${targetUrl}" target="_blank" rel="noopener noreferrer">${copy.title}</a></h3>
       <p class="repo-slug mono">${item.name}</p>
       <p class="repo-desc">${copy.desc}</p>
       <div class="repo-actions">
-        <a class="btn btn-xs btn-primary" href="${item.url}" target="_blank" rel="noopener noreferrer">${t.openDemo} &rarr;</a>
-        <a class="btn btn-xs btn-ghost" href="${item.repoUrl}" target="_blank" rel="noopener noreferrer">${t.viewSource}</a>
+        <a class="btn btn-xs btn-primary" href="${targetUrl}" target="_blank" rel="noopener noreferrer">${item.privateSource ? (state.lang === 'es' ? 'Visitar Hafek' : 'Visit Hafek') : t.openDemo} &rarr;</a>
+        ${item.privateSource ? '' : `<a class="btn btn-xs btn-ghost" href="${item.repoUrl}" target="_blank" rel="noopener noreferrer">${t.viewSource}</a>`}
       </div>
     `;
     grid.appendChild(card);

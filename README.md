@@ -41,11 +41,11 @@ El tema y el idioma se guardan en el navegador. El parámetro `lang` tiene prior
 | [TaskFlow](https://andres-dlt.github.io/?lang=es&q=taskflow) | [Abrir](https://taskflow-web-e5dk.onrender.com) | [taskflow](https://github.com/Andres-DLT/taskflow) |
 | [Pulso Mercado](https://andres-dlt.github.io/?lang=es&q=pulso-mercado) | [Abrir](https://pulso-mercado.vercel.app) | [pulso-mercado](https://github.com/Andres-DLT/pulso-mercado) |
 | [Job Tracker](https://andres-dlt.github.io/?lang=es&q=job-tracker) | [Abrir](https://job-tracker-gilt-chi.vercel.app) | [job-tracker](https://github.com/Andres-DLT/job-tracker) |
-| [Hafek](https://andres-dlt.github.io/?lang=es&q=hafek) | [Abrir](https://andres-dlt.github.io/hafek/) | [Sitio de Hafek](https://hafek.web.app/es) |
+| [Hafek](https://andres-dlt.github.io/?lang=es&q=hafek) | [Abrir](https://hafek.web.app/es) | [Sitio de Hafek](https://hafek.web.app/es) |
 | [TCTSRK](https://andres-dlt.github.io/?lang=es&q=tctsrk) | [Abrir](https://tctsrk.andresdlt.chatgpt.site) | [tctsrk](https://github.com/Andres-DLT/tctsrk) |
 | [Online Store](https://andres-dlt.github.io/?lang=es&q=online-store) | [Abrir](https://online-store-nine-topaz.vercel.app) | [online-store](https://github.com/Andres-DLT/online-store) |
 
-Hafek es el nuevo nombre de Certare. Su código se mantiene en un repositorio privado. La ruta [hafek/](hafek/) forma parte del contenido estático publicado por este panel.
+Hafek es el nuevo nombre de Certare. Su código se mantiene en un repositorio privado. La ruta [hafek/](hafek/) redirige al sitio oficial de la consultora tecnológica especializada en integración de inteligencia artificial. Los formularios se mantienen únicamente en Firebase Hosting.
 
 ## Ejecutar y verificar
 

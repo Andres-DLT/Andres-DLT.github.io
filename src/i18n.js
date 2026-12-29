@@ -165,8 +165,8 @@ export const REPO_CATALOG = [
     name: 'Hafek',
     category: 'fullstack',
     lang: 'TypeScript',
-    url: 'https://andres-dlt.github.io/hafek/',
-    repoUrl: 'https://github.com/Andres-DLT/certare'
+    url: 'https://hafek.web.app/es',
+    privateSource: true
   },
   {
     id: 'tctsrk',
@@ -192,7 +192,7 @@ export const I18N = {
     skipLink: 'Saltar al catálogo de demos',
     eyebrow: 'Andres-DLT · Portafolio Interactivo',
     heroTitle: 'Seis sistemas complejos, explicados en 30 segundos',
-    heroLead: 'Demos interactivas construidas desde cero para entender inteligencia artificial, consenso distribuido, iluminación global y evolución — más el catálogo completo de mis 22 repositorios públicos con demo en vivo.',
+    heroLead: 'Demos interactivas construidas desde cero para entender inteligencia artificial, consenso distribuido, iluminación global y evolución — más el catálogo completo de mis 22 proyectos con demo en vivo.',
     themeLight: 'Claro',
     themeDark: 'Oscuro',
     themeLabel: 'Cambiar tema visual',
@@ -204,13 +204,13 @@ export const I18N = {
     filterSystems: 'Sistemas y Código',
     filterGraphics: 'Gráficos y Vida Artificial',
     filterFullstack: 'Web y Full-Stack',
-    searchPlaceholder: 'Buscar entre los 22 repositorios…',
+    searchPlaceholder: 'Buscar entre los 22 proyectos…',
     searchLabel: 'Buscar repositorios por nombre o tecnología',
     featuredEyebrow: 'Selección destacada · Explicaciones explorables',
     featuredTitle: 'Las 6 demos insignia',
     catalogEyebrow: 'Archivo completo en GitHub',
     catalogTitle: 'Más proyectos y experimentos (16)',
-    catalogLead: 'Todos los demás repositorios públicos con aplicación o demo desplegada: RAG, tokenizadores, simulación, sistemas backend y aplicaciones web full-stack.',
+    catalogLead: 'Todos los demás proyectos con aplicación o demo desplegada: RAG, tokenizadores, simulación, sistemas backend y aplicaciones web full-stack.',
     emptyState: 'Ningún proyecto coincide con ese filtro o búsqueda.',
     card30sLabel: 'Qué verás en 30 s',
     cardWhyLabel: 'Por qué importa',
@@ -331,7 +331,7 @@ export const I18N = {
       },
       'hafek': {
         title: 'Hafek',
-        desc: 'Consultora tecnológica y agencia de IA. Catálogo bilingüe de servicios de desarrollo, pruebas e infraestructura para web y Android.'
+        desc: 'Consultora tecnológica especializada en integración de inteligencia artificial. Explora los servicios y agenda una consulta.'
       },
       'tctsrk': {
         title: 'TCTSRK',
@@ -350,7 +350,7 @@ export const I18N = {
     pillar2Desc: 'Cada lección configura un escenario vivo, explica qué mirar y te invita a romperlo con fichas desplegables.',
     pillar3Title: 'Cero magia oculta',
     pillar3Desc: 'Código cliente transparente en ES/EN, enlaces compartibles por URL, accesible por teclado y verificado con pruebas automáticas.',
-    footerCopy: 'Construido por Andres-DLT · 22 repositorios públicos con demo en vivo.',
+    footerCopy: 'Construido por Andres-DLT · 22 proyectos con demo en vivo.',
     footerRepo: 'Ver perfil completo en GitHub'
   },
   en: {
@@ -358,7 +358,7 @@ export const I18N = {
     skipLink: 'Skip to demo catalog',
     eyebrow: 'Andres-DLT · Interactive Portfolio',
     heroTitle: 'Six complex systems, explained in 30 seconds',
-    heroLead: 'Interactive demos built from scratch to show how artificial intelligence, distributed consensus, global illumination, and evolution actually work — plus the full catalog of all 22 public repositories with live demos.',
+    heroLead: 'Interactive demos built from scratch to show how artificial intelligence, distributed consensus, global illumination, and evolution actually work — plus the full catalog of all 22 projects with live demos.',
     themeLight: 'Light',
     themeDark: 'Dark',
     themeLabel: 'Toggle color theme',
@@ -370,7 +370,7 @@ export const I18N = {
     filterSystems: 'Systems & Code',
     filterGraphics: 'Graphics & Artificial Life',
     filterFullstack: 'Web & Full-Stack',
-    searchPlaceholder: 'Search across all 22 repositories…',
+    searchPlaceholder: 'Search across all 22 projects…',
     searchLabel: 'Search repositories by name or technology',
     featuredEyebrow: 'Featured selection · Explorable explanations',
     featuredTitle: 'The 6 flagship demos',
@@ -497,7 +497,7 @@ export const I18N = {
       },
       'hafek': {
         title: 'Hafek',
-        desc: 'Technology consultancy and AI agency. Bilingual catalog of software engineering, testing and infrastructure services on the web and Android.'
+        desc: 'Technology consultancy specializing in AI integration. Explore services and request a consultation.'
       },
       'tctsrk': {
         title: 'TCTSRK',
@@ -516,7 +516,7 @@ export const I18N = {
     pillar2Desc: 'Each lesson stages a live scenario, explains what to watch, and lets you break it with inline help drawers.',
     pillar3Title: 'No hidden magic',
     pillar3Desc: 'Transparent client-side code in ES/EN, shareable URL state, keyboard-accessible UI, and automated tests.',
-    footerCopy: 'Built by Andres-DLT · 22 public repositories with live demos.',
+    footerCopy: 'Built by Andres-DLT · 22 projects with live demos.',
     footerRepo: 'Browse full GitHub profile'
   }
 };

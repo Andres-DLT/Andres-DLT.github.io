@@ -2,9 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { DEMO_CATALOG, REPO_CATALOG, I18N } from '../src/i18n.js';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function collectKeys(obj, prefix = '') {
   const keys = [];
@@ -58,6 +59,11 @@ test('All 6 flagship demos and 16 additional repos (22 total) have translations 
     assert.ok(I18N.es.repos[item.id], `Missing ES repo copy for ${item.id}`);
     assert.ok(I18N.en.repos[item.id], `Missing EN repo copy for ${item.id}`);
     assert.match(item.url, /^https:\/\//);
+    if (item.id === 'hafek') {
+      assert.equal(item.privateSource, true);
+      assert.equal(item.repoUrl, undefined);
+      continue;
+    }
     assert.match(item.repoUrl, /^https:\/\/github\.com\/Andres-DLT\//);
   }
   assert.equal(seen.size, 22);
