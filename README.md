@@ -57,7 +57,7 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Abre [la portada local](http://127.0.0.1:8000/?lang=es). Busca `tinta`, cambia a inglés y recarga. La búsqueda debe seguir aplicada. Vuelve a mostrar todos los proyectos, alterna el tema y prueba los enlaces de una tarjeta destacada y una normal.
 
-La integración continua ejecuta `npm test` con Node.js 22 en Ubuntu. No hace falta instalar dependencias. En Windows nativo, la auditoría actual puede duplicar la letra de unidad al resolver rutas. Usa WSL con Node para Linux o consulta la ejecución de GitHub Actions.
+La integración continua ejecuta `npm test` con Node.js 22 en Ubuntu. Puedes ejecutar el mismo comando en PowerShell desde la raíz del repositorio. La auditoría resuelve las rutas locales con `fileURLToPath` y no requiere instalar dependencias adicionales.
 
 ## Actualizar el catálogo
 
