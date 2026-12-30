@@ -104,3 +104,18 @@ test('CSS includes focus-visible, prefers-reduced-motion, and responsive repo gr
   assert.ok(css.includes('prefers-reduced-motion'), 'CSS must respect prefers-reduced-motion');
   assert.ok(css.includes('.repo-grid'), 'CSS must style .repo-grid');
 });
+
+import { matchesSearch } from '../src/app.js';
+
+test('Bilingual search covers names, technologies, accents and combined queries', () => {
+  const all = [...DEMO_CATALOG, ...REPO_CATALOG];
+  const ids = query => all.filter(x => matchesSearch(x, query)).map(x => x.id);
+  for (const x of all) assert.ok(ids(x.id).includes(x.id));
+  assert.equal(ids('  ').length, 22);
+  assert.deepEqual(ids('hnsw'), ['vector-atlas-3d']);
+  assert.ok(ids('PostgreSQL').includes('taskflow'));
+  assert.ok(ids('POSTGRESQL yjs').includes('tinta'));
+  assert.ok(ids('paraiso').includes('ave-del-paraiso-sobel'));
+  assert.deepEqual(ids('xyzunmatched'), []);
+  assert.equal(all.find(x => x.id === 'tinta').url, 'https://tinta-docs.vercel.app/demo');
+});

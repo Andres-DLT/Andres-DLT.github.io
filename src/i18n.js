@@ -1,6 +1,7 @@
 export const DEMO_CATALOG = [
   {
     id: 'radiance-sand',
+    keywords: 'WebGL2 GLSL lighting luz',
     category: 'graphics',
     accent: 'ochre',
     url: 'https://andres-dlt.github.io/radiance-sand/',
@@ -10,6 +11,7 @@ export const DEMO_CATALOG = [
   },
   {
     id: 'raft-chaos-lab',
+    keywords: 'distributed systems consenso',
     category: 'systems',
     accent: 'vermilion',
     url: 'https://andres-dlt.github.io/raft-chaos-lab/',
@@ -19,6 +21,7 @@ export const DEMO_CATALOG = [
   },
   {
     id: 'vector-atlas-3d',
+    keywords: 'HNSW embeddings vector search',
     category: 'ai',
     accent: 'cobalt',
     url: 'https://andres-dlt.github.io/vector-atlas-3d/',
@@ -28,6 +31,7 @@ export const DEMO_CATALOG = [
   },
   {
     id: 'micro-gpt-cristal',
+    keywords: 'Python JavaScript transformer BPE',
     category: 'ai',
     accent: 'teal',
     url: 'https://andres-dlt.github.io/micro-gpt-cristal/',
@@ -37,6 +41,7 @@ export const DEMO_CATALOG = [
   },
   {
     id: 'repo-metropolis',
+    keywords: 'Three.js GitHub API',
     category: 'systems',
     accent: 'cobalt',
     url: 'https://andres-dlt.github.io/repo-metropolis/',
@@ -46,6 +51,7 @@ export const DEMO_CATALOG = [
   },
   {
     id: 'criaturas-evolutivas',
+    keywords: 'physics física evolution',
     category: 'graphics',
     accent: 'teal',
     url: 'https://andres-dlt.github.io/criaturas-evolutivas/',
@@ -58,6 +64,7 @@ export const DEMO_CATALOG = [
 export const REPO_CATALOG = [
   {
     id: 'gpt-tokenizer',
+    keywords: 'Python BPE tiktoken',
     name: 'gpt-tokenizer',
     category: 'ai',
     lang: 'Python',
@@ -66,6 +73,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'fundamenta-rag',
+    keywords: 'Python RAG BM25 embeddings',
     name: 'fundamenta-rag',
     category: 'ai',
     lang: 'Python',
@@ -74,6 +82,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'folio-rag',
+    keywords: 'Streamlit Python TF-IDF RAG',
     name: 'folio-rag',
     category: 'ai',
     lang: 'Python',
@@ -82,6 +91,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'epigenome',
+    keywords: 'Europe PMC PubMed metilación',
     name: 'epigenome',
     category: 'ai',
     lang: 'HTML',
@@ -90,6 +100,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'carreteras-neuronales',
+    keywords: 'genetic algorithm algoritmo genético',
     name: 'carreteras-neuronales',
     category: 'graphics',
     lang: 'JavaScript',
@@ -98,6 +109,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'ave-del-paraiso-sobel',
+    keywords: 'Python OpenCV Sobel',
     name: 'ave-del-paraiso-sobel',
     category: 'graphics',
     lang: 'JavaScript',
@@ -106,6 +118,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'aplasta-ciudad',
+    keywords: 'Three.js WebGL',
     name: 'aplasta-ciudad',
     category: 'graphics',
     lang: 'JavaScript',
@@ -114,6 +127,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'quantumshield',
+    keywords: 'Web Crypto',
     name: 'quantumshield',
     category: 'systems',
     lang: 'HTML',
@@ -122,14 +136,16 @@ export const REPO_CATALOG = [
   },
   {
     id: 'tinta',
+    keywords: 'Yjs Next.js React Supabase PostgreSQL WebSockets',
     name: 'tinta',
     category: 'fullstack',
     lang: 'TypeScript',
-    url: 'https://tinta-docs.vercel.app',
+    url: 'https://tinta-docs.vercel.app/demo',
     repoUrl: 'https://github.com/Andres-DLT/tinta'
   },
   {
     id: 'url-shortener',
+    keywords: 'Node.js PostgreSQL React Redis Streams Docker',
     name: 'url-shortener',
     category: 'systems',
     lang: 'JavaScript',
@@ -138,6 +154,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'taskflow',
+    keywords: 'React Node.js Express PostgreSQL Docker GitHub Actions Terraform AWS',
     name: 'taskflow',
     category: 'systems',
     lang: 'JavaScript',
@@ -146,6 +163,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'pulso-mercado',
+    keywords: 'Next.js React',
     name: 'pulso-mercado',
     category: 'fullstack',
     lang: 'JavaScript',
@@ -154,6 +172,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'job-tracker',
+    keywords: 'Next.js React PostgreSQL Drizzle ORM Resend',
     name: 'job-tracker',
     category: 'fullstack',
     lang: 'TypeScript',
@@ -162,6 +181,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'hafek',
+    keywords: 'Angular Capacitor Firebase Android',
     name: 'Hafek',
     category: 'fullstack',
     lang: 'TypeScript',
@@ -170,6 +190,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'tctsrk',
+    keywords: 'Stripe Supabase Next.js React',
     name: 'tctsrk',
     category: 'fullstack',
     lang: 'JavaScript',
@@ -178,6 +199,7 @@ export const REPO_CATALOG = [
   },
   {
     id: 'online-store',
+    keywords: 'HTML CSS JavaScript',
     name: 'online-store',
     category: 'fullstack',
     lang: 'JavaScript',
@@ -189,14 +211,14 @@ export const REPO_CATALOG = [
 export const I18N = {
   es: {
     pageTitle: 'Andres-DLT · Laboratorio de Explicaciones Explorables y Repositorios',
-    skipLink: 'Saltar al catálogo de demos',
+    skipLink: 'Saltar al buscador',
     eyebrow: 'Andres-DLT · Portafolio Interactivo',
-    heroTitle: 'Seis sistemas complejos, explicados en 30 segundos',
-    heroLead: 'Demos interactivas construidas desde cero para entender inteligencia artificial, consenso distribuido, iluminación global y evolución — más el catálogo completo de mis 22 proyectos con demo en vivo.',
+    heroTitle: 'Andrés · Ingeniería de IA y software',
+    heroLead: 'Explora 22 proyectos. Sigue una predicción de un modelo de lenguaje, aísla un servidor o edita un documento en equipo. Cada demo incluye una forma de comprobar cómo funciona.',
     themeLight: 'Claro',
     themeDark: 'Oscuro',
     themeLabel: 'Cambiar tema visual',
-    langLabel: 'Cambiar idioma',
+    langLabel: 'Cambiar a inglés',
     githubProfile: 'Perfil en GitHub',
     filterAria: 'Filtrar proyectos por tema',
     filterAll: 'Todos (22)',
@@ -205,12 +227,12 @@ export const I18N = {
     filterGraphics: 'Gráficos y Vida Artificial',
     filterFullstack: 'Web y Full-Stack',
     searchPlaceholder: 'Buscar entre los 22 proyectos…',
-    searchLabel: 'Buscar repositorios por nombre o tecnología',
+    searchLabel: 'Buscar proyectos por nombre o tecnología',
     featuredEyebrow: 'Selección destacada · Explicaciones explorables',
-    featuredTitle: 'Las 6 demos insignia',
-    catalogEyebrow: 'Archivo completo en GitHub',
-    catalogTitle: 'Más proyectos y experimentos (16)',
-    catalogLead: 'Todos los demás proyectos con aplicación o demo desplegada: RAG, tokenizadores, simulación, sistemas backend y aplicaciones web full-stack.',
+    featuredTitle: 'Experimentos interactivos',
+    catalogEyebrow: 'Catálogo',
+    catalogTitle: 'Aplicaciones y proyectos',
+    catalogLead: 'Abre una aplicación o explora su implementación. Las fichas indican cuándo necesitas una cuenta para guardar datos.',
     emptyState: 'Ningún proyecto coincide con ese filtro o búsqueda.',
     card30sLabel: 'Qué verás en 30 s',
     cardWhyLabel: 'Por qué importa',
@@ -307,19 +329,19 @@ export const I18N = {
       },
       'quantumshield': {
         title: 'QuantumShield',
-        desc: 'Demostración experimental interactiva con archivos ficticios centrada en seguridad y visualización criptográfica.'
+        desc: 'Prueba la bóveda y el recorrido de recuperación con archivos ficticios. El navegador procesa los archivos localmente.'
       },
       'tinta': {
         title: 'Tinta',
-        desc: 'Editor colaborativo en tiempo real con Yjs, WebSockets, Next.js y Supabase: cursores en vivo, edición concurrente y permisos.'
+        desc: 'Prueba la sala sin registro y simula otro editor. Yjs combina las ediciones y WebSockets sincroniza las sesiones.'
       },
       'url-shortener': {
         title: 'URL Shortener',
-        desc: 'Acortador de enlaces en Node.js con PostgreSQL, Redis Streams y panel analítico en React (demo pública en solo lectura).'
+        desc: 'Explora el panel de clics en modo lectura. Redis Streams separa las estadísticas de la redirección. Render puede tardar en iniciar.'
       },
       'taskflow': {
         title: 'TaskFlow',
-        desc: 'Gestor de tareas con Docker, GitHub Actions y observabilidad. Incluye demo en Render e infraestructura Terraform para AWS.'
+        desc: 'Crea una tarea y recarga para comprobar que se guardó. La demo en Render puede tardar en iniciar. El repositorio incluye Terraform para AWS.'
       },
       'pulso-mercado': {
         title: 'Pulso Mercado',
@@ -327,7 +349,7 @@ export const I18N = {
       },
       'job-tracker': {
         title: 'Job Tracker',
-        desc: 'Seguimiento de postulaciones, historial de entrevistas, tasas de respuesta y recordatorios con Next.js, PostgreSQL y Drizzle ORM.'
+        desc: 'Explora el seguimiento de candidaturas. Inicia sesión para guardar entrevistas, respuestas y recordatorios.'
       },
       'hafek': {
         title: 'Hafek',
@@ -342,27 +364,27 @@ export const I18N = {
         desc: 'Tienda web con HTML, CSS y JavaScript: filtros, carrito persistente, cálculo de envíos y checkout simulado.'
       }
     },
-    methodTitle: 'Diseñadas para aprender tocando',
-    methodLead: 'Cada proyecto insignia sigue el mismo estándar editorial e interactivo para que tanto un visitante curioso como un ingeniero saquen provecho desde el primer segundo.',
-    pillar1Title: 'Guiado vs. Laboratorio',
-    pillar1Desc: 'Empieza con una vista enfocada y sin ruido; abre la telemetría completa y los controles expertos con un clic.',
-    pillar2Title: 'Micro-experimentos en 1 clic',
-    pillar2Desc: 'Cada lección configura un escenario vivo, explica qué mirar y te invita a romperlo con fichas desplegables.',
-    pillar3Title: 'Cero magia oculta',
-    pillar3Desc: 'Código cliente transparente en ES/EN, enlaces compartibles por URL, accesible por teclado y verificado con pruebas automáticas.',
+    methodTitle: 'Cómo evaluar un proyecto',
+    methodLead: 'Prueba una predicción, observa el resultado y contrástalo con el código.',
+    pillar1Title: 'Elige una pregunta',
+    pillar1Desc: 'En Folio, usa un PDF de ejemplo. Haz una pregunta y abre la página citada para comprobar la respuesta.',
+    pillar2Title: 'Cambia una variable',
+    pillar2Desc: 'En Vector Atlas, amplía la búsqueda sin cambiar la consulta. Compara el coste y los vecinos recuperados.',
+    pillar3Title: 'Provoca un fallo',
+    pillar3Desc: 'En Raft, aísla al líder y envía una escritura. Observa qué nodos pueden confirmarla y qué ocurre al reconectar la red.',
     footerCopy: 'Construido por Andres-DLT · 22 proyectos con demo en vivo.',
     footerRepo: 'Ver perfil completo en GitHub'
   },
   en: {
     pageTitle: 'Andres-DLT · Explorable Explanations Lab & Repositories',
-    skipLink: 'Skip to demo catalog',
+    skipLink: 'Skip to project search',
     eyebrow: 'Andres-DLT · Interactive Portfolio',
-    heroTitle: 'Six complex systems, explained in 30 seconds',
-    heroLead: 'Interactive demos built from scratch to show how artificial intelligence, distributed consensus, global illumination, and evolution actually work — plus the full catalog of all 22 projects with live demos.',
+    heroTitle: 'Andrés · AI and software engineering',
+    heroLead: 'Explore 22 projects. Trace a language model prediction, isolate a server or edit a shared document. Each demo gives you a way to test how the system works.',
     themeLight: 'Light',
     themeDark: 'Dark',
     themeLabel: 'Toggle color theme',
-    langLabel: 'Switch language',
+    langLabel: 'Switch to Spanish',
     githubProfile: 'GitHub Profile',
     filterAria: 'Filter projects by topic',
     filterAll: 'All (22)',
@@ -371,12 +393,12 @@ export const I18N = {
     filterGraphics: 'Graphics & Artificial Life',
     filterFullstack: 'Web & Full-Stack',
     searchPlaceholder: 'Search across all 22 projects…',
-    searchLabel: 'Search repositories by name or technology',
+    searchLabel: 'Search projects by name or technology',
     featuredEyebrow: 'Featured selection · Explorable explanations',
-    featuredTitle: 'The 6 flagship demos',
-    catalogEyebrow: 'Complete GitHub archive',
-    catalogTitle: 'More projects & experiments (16)',
-    catalogLead: 'Every other public repository with a deployed demo or app: RAG engines, tokenizers, simulations, backend systems, and full-stack web apps.',
+    featuredTitle: 'Interactive experiments',
+    catalogEyebrow: 'Catalog',
+    catalogTitle: 'Applications and projects',
+    catalogLead: 'Try a live application or explore its implementation. Look for sign-in requirements before saving data.',
     emptyState: 'No projects match that filter or search query.',
     card30sLabel: 'What you see in 30 s',
     cardWhyLabel: 'Why it matters',
@@ -473,19 +495,19 @@ export const I18N = {
       },
       'quantumshield': {
         title: 'QuantumShield',
-        desc: 'An experimental interactive demonstration using sample files to explore security and cryptographic workflows.'
+        desc: 'Try the vault and recovery flow with fictional files only. The browser processes files locally.'
       },
       'tinta': {
         title: 'Tinta',
-        desc: 'A collaborative editor built with Yjs, WebSockets, Next.js, and Supabase featuring concurrent editing, live cursors, and permissions.'
+        desc: 'Try the room without signing in and simulate another editor. Yjs merges changes and WebSockets synchronize sessions.'
       },
       'url-shortener': {
         title: 'URL Shortener',
-        desc: 'A Node.js URL shortener with PostgreSQL, Redis Streams, and a React analytics dashboard (read-only public demo).'
+        desc: 'Explore the read-only analytics dashboard. Redis Streams separates click processing from redirects. Render may take a moment to start.'
       },
       'taskflow': {
         title: 'TaskFlow',
-        desc: 'A task manager with Docker, GitHub Actions, and observability. Includes a Render demo and Terraform infrastructure for AWS.'
+        desc: 'Create a task and reload to check persistence. The Render demo can take a moment to start. The repository includes Terraform for AWS.'
       },
       'pulso-mercado': {
         title: 'Pulso Mercado',
@@ -493,7 +515,7 @@ export const I18N = {
       },
       'job-tracker': {
         title: 'Job Tracker',
-        desc: 'Track job applications, interview history, response rates, and reminders with Next.js, PostgreSQL, and Drizzle ORM.'
+        desc: 'Explore the application tracker. Sign in to save interviews, responses and reminders.'
       },
       'hafek': {
         title: 'Hafek',
@@ -508,14 +530,14 @@ export const I18N = {
         desc: 'A storefront built with HTML, CSS, and JavaScript featuring filters, a persistent cart, shipping calculations, and simulated checkout.'
       }
     },
-    methodTitle: 'Designed to learn by touching',
-    methodLead: 'Every flagship project follows the same editorial, interactive standard so both first-time visitors and engineers get immediate insight without hiding technical depth.',
-    pillar1Title: 'Guided vs. Lab',
-    pillar1Desc: 'Start in a focused, uncluttered view; reveal full telemetry and expert controls in one click.',
-    pillar2Title: 'One-click micro-experiments',
-    pillar2Desc: 'Each lesson stages a live scenario, explains what to watch, and lets you break it with inline help drawers.',
-    pillar3Title: 'No hidden magic',
-    pillar3Desc: 'Transparent client-side code in ES/EN, shareable URL state, keyboard-accessible UI, and automated tests.',
+    methodTitle: 'How to evaluate a project',
+    methodLead: 'Make a prediction, observe the result and check it against the implementation.',
+    pillar1Title: 'Choose a question',
+    pillar1Desc: 'In Folio, use a sample PDF. Ask a question and open the cited page to verify the answer.',
+    pillar2Title: 'Change one variable',
+    pillar2Desc: 'In Vector Atlas, widen the search without changing the query. Compare the cost and the neighbors retrieved.',
+    pillar3Title: 'Introduce a failure',
+    pillar3Desc: 'In Raft, isolate the leader and issue a write. Watch which nodes can confirm it and what happens when the network reconnects.',
     footerCopy: 'Built by Andres-DLT · 22 projects with live demos.',
     footerRepo: 'Browse full GitHub profile'
   }

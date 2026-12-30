@@ -7,7 +7,7 @@
   <meta name="description" content="Portafolio con los 22 proyectos de Andres-DLT: 6 demos científicas interactivas insignia y 16 proyectos de IA, RAG, gráficos, backend y full-stack.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://andres-dlt.github.io/">
-  <meta property="og:title" content="Andres-DLT · Seis sistemas complejos, explicados en 30 segundos">
+  <meta property="og:title" content="Andrés · Ingeniería de IA y software">
   <meta property="og:description" content="6 demos interactivas insignia y catálogo completo de 22 proyectos con aplicación o demo en vivo.">
   <meta property="og:image" content="https://andres-dlt.github.io/assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#demo-grid" data-i18n="skipLink">Saltar al catálogo de demos</a>
+  <a class="skip-link" href="#repo-search" data-i18n="skipLink">Saltar al buscador</a>
 
   <div class="shell">
     <header class="topbar">
@@ -29,16 +29,16 @@
         <span class="brand-eyebrow" data-i18n="eyebrow">Andres-DLT · Portafolio Interactivo</span>
       </a>
       <div class="controls">
-        <button id="btn-lang" class="btn mono" type="button" aria-label="Cambiar idioma">EN</button>
-        <button id="btn-theme" class="btn" type="button" aria-label="Cambiar tema visual">Oscuro</button>
+        <button id="btn-lang" class="btn mono" type="button" aria-label="EN · Cambiar a inglés">EN</button>
+        <button id="btn-theme" class="btn" type="button" aria-label="Oscuro · Cambiar tema visual">Oscuro</button>
         <a class="btn btn-ghost" href="https://github.com/Andres-DLT" target="_blank" rel="noopener noreferrer" data-i18n="githubProfile">Perfil en GitHub</a>
       </div>
     </header>
 
     <main>
       <section class="hero">
-        <h1 data-i18n="heroTitle">Seis sistemas complejos, explicados en 30 segundos</h1>
-        <p class="hero-lead" data-i18n="heroLead">Demos interactivas construidas desde cero para entender inteligencia artificial, consenso distribuido, iluminación global y evolución — más el catálogo completo de mis 22 proyectos con demo en vivo.</p>
+        <h1 data-i18n="heroTitle">Andrés · Ingeniería de IA y software</h1>
+        <p class="hero-lead" data-i18n="heroLead">Explora 22 proyectos. Sigue una predicción de un modelo de lenguaje, aísla un servidor o edita un documento en equipo. Cada demo incluye una forma de comprobar cómo funciona.</p>
       </section>
 
       <div class="toolbar">
@@ -54,40 +54,42 @@
         </div>
       </div>
 
+      <p id="results-count" role="status" class="result-count"></p>
+
       <section id="featured-section" class="catalog-section" aria-labelledby="featured-title">
         <div class="section-head">
           <span class="section-eyebrow" data-i18n="featuredEyebrow">Selección destacada · Explicaciones explorables</span>
-          <h2 id="featured-title" data-i18n="featuredTitle">Las 6 demos insignia</h2>
+          <h2 id="featured-title" data-i18n="featuredTitle">Experimentos interactivos</h2>
         </div>
-        <div id="demo-grid" class="demo-grid" aria-live="polite"></div>
+        <div id="demo-grid" class="demo-grid"></div>
       </section>
 
       <section id="archive-section" class="catalog-section archive-section" aria-labelledby="catalog-title">
         <div class="section-head">
-          <span class="section-eyebrow" data-i18n="catalogEyebrow">Archivo completo en GitHub</span>
-          <h2 id="catalog-title" data-i18n="catalogTitle">Más proyectos y experimentos (16)</h2>
-          <p class="section-lead" data-i18n="catalogLead">Todos los demás proyectos con aplicación o demo desplegada: RAG, tokenizadores, simulación, sistemas backend y aplicaciones web full-stack.</p>
+          <span class="section-eyebrow" data-i18n="catalogEyebrow">Catálogo</span>
+          <h2 id="catalog-title" data-i18n="catalogTitle">Aplicaciones y proyectos</h2>
+          <p class="section-lead" data-i18n="catalogLead">Abre una aplicación o explora su implementación. Las fichas indican cuándo necesitas una cuenta para guardar datos.</p>
         </div>
-        <div id="repo-grid" class="repo-grid" aria-live="polite"></div>
+        <div id="repo-grid" class="repo-grid"></div>
       </section>
 
       <p id="empty-state" class="empty-state" hidden data-i18n="emptyState">Ningún proyecto coincide con ese filtro o búsqueda.</p>
 
       <section class="method-section" aria-labelledby="method-title">
-        <h2 id="method-title" data-i18n="methodTitle">Diseñadas para aprender tocando</h2>
-        <p class="method-lead" data-i18n="methodLead">Cada proyecto insignia sigue el mismo estándar editorial e interactivo para que tanto un visitante curioso como un ingeniero saquen provecho desde el primer segundo.</p>
+        <h2 id="method-title" data-i18n="methodTitle">Cómo evaluar un proyecto</h2>
+        <p class="method-lead" data-i18n="methodLead">Prueba una predicción, observa el resultado y contrástalo con el código.</p>
         <div class="pillars">
           <div class="pillar">
-            <h3 data-i18n="pillar1Title">Guiado vs. Laboratorio</h3>
-            <p data-i18n="pillar1Desc">Empieza con una vista enfocada y sin ruido; abre la telemetría completa y los controles expertos con un clic.</p>
+            <h3 data-i18n="pillar1Title">Elige una pregunta</h3>
+            <p data-i18n="pillar1Desc">En Folio, usa un PDF de ejemplo. Haz una pregunta y abre la página citada para comprobar la respuesta.</p>
           </div>
           <div class="pillar">
-            <h3 data-i18n="pillar2Title">Micro-experimentos en 1 clic</h3>
-            <p data-i18n="pillar2Desc">Cada lección configura un escenario vivo, explica qué mirar y te invita a romperlo con fichas desplegables.</p>
+            <h3 data-i18n="pillar2Title">Cambia una variable</h3>
+            <p data-i18n="pillar2Desc">En Vector Atlas, amplía la búsqueda sin cambiar la consulta. Compara el coste y los vecinos recuperados.</p>
           </div>
           <div class="pillar">
-            <h3 data-i18n="pillar3Title">Cero magia oculta</h3>
-            <p data-i18n="pillar3Desc">Código cliente transparente en ES/EN, enlaces compartibles por URL, accesible por teclado y verificado con pruebas automáticas.</p>
+            <h3 data-i18n="pillar3Title">Provoca un fallo</h3>
+            <p data-i18n="pillar3Desc">En Raft, aísla al líder y envía una escritura. Observa qué nodos pueden confirmarla y qué ocurre al reconectar la red.</p>
           </div>
         </div>
       </section>

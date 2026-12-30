@@ -70,10 +70,18 @@ function getCategoryLabel(cat, t) {
   return map[cat] || cat;
 }
 
-function matchesSearch(haystack) {
-  const q = state.query.trim().toLowerCase();
-  if (!q) return true;
-  return haystack.toLowerCase().includes(q);
+function normalize(text) {
+  return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+}
+
+export function matchesSearch(item, query) {
+  // Search both languages so sharing a query or switching languages preserves matches.
+  const labels = Object.values(I18N).flatMap(t => {
+    const copy = t.demos[item.id] || t.repos[item.id];
+    return [copy.title, copy.desc, copy.subtitle, copy.see30s, getTechLabel(item.id, t), getCategoryLabel(item.category, t)];
+  });
+  const haystack = normalize([item.id, item.name, item.lang, item.keywords, ...labels].join(' '));
+  return normalize(query.trim()).split(/\s+/).every(term => haystack.includes(term));
 }
 
 function renderCards() {
@@ -87,7 +95,7 @@ function renderCards() {
     const copy = t.demos[item.id];
     const tech = getTechLabel(item.id, t);
     const catOk = state.filter === 'all' || item.category === state.filter;
-    const searchOk = matchesSearch(`${item.id} ${copy.title} ${copy.subtitle} ${copy.see30s} ${tech} ${item.lang}`);
+    const searchOk = matchesSearch(item, state.query);
     const visible = catOk && searchOk;
     if (visible) visibleCount += 1;
 
@@ -143,7 +151,7 @@ function renderRepos() {
     const targetUrl = item.id === 'hafek' ? new URL('/' + state.lang, item.url).href : item.url;
     const catLabel = getCategoryLabel(item.category, t);
     const catOk = state.filter === 'all' || item.category === state.filter;
-    const searchOk = matchesSearch(`${item.name} ${copy.title} ${copy.desc} ${item.lang} ${catLabel}`);
+    const searchOk = matchesSearch(item, state.query);
     const visible = catOk && searchOk;
     if (visible) visibleCount += 1;
 
@@ -176,6 +184,11 @@ function renderRepos() {
 
 function updateEmptyState(featuredVisible, reposVisible) {
   const empty = document.getElementById('empty-state');
+  const total = featuredVisible + reposVisible;
+  const count = document.getElementById('results-count');
+  if (count) count.textContent = state.lang === 'es'
+    ? `${total} de ${DEMO_CATALOG.length + REPO_CATALOG.length} proyectos`
+    : `${total} of ${DEMO_CATALOG.length + REPO_CATALOG.length} projects`;
   if (!empty) return;
   empty.hidden = featuredVisible + reposVisible > 0;
 }
@@ -210,15 +223,10 @@ function applyTranslations() {
   const btnLang = document.getElementById('btn-lang');
   if (btnLang) {
     btnLang.textContent = state.lang === 'es' ? 'EN' : 'ES';
-    btnLang.setAttribute('aria-label', t.langLabel);
+    btnLang.setAttribute('aria-label', btnLang.textContent + ' · ' + t.langLabel);
   }
 
-  const btnTheme = document.getElementById('btn-theme');
-  if (btnTheme) {
-    btnTheme.textContent = state.theme === 'dark' ? t.themeLight : t.themeDark;
-    btnTheme.setAttribute('aria-label', t.themeLabel);
-  }
-
+  applyTheme();
   renderAll();
 }
 
@@ -228,6 +236,7 @@ function applyTheme() {
   const btnTheme = document.getElementById('btn-theme');
   if (btnTheme) {
     btnTheme.textContent = state.theme === 'dark' ? t.themeLight : t.themeDark;
+    btnTheme.setAttribute('aria-label', btnTheme.textContent + ' · ' + t.themeLabel);
   }
 }
 
@@ -255,7 +264,6 @@ function init() {
     state.query = qSearch;
   }
 
-  applyTheme();
   applyTranslations();
 
   const search = document.getElementById('repo-search');

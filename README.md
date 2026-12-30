@@ -1,6 +1,6 @@
 # Panel del portafolio personal de Andrés
 
-[Ver el panel en español](https://andres-dlt.github.io/?lang=es) · [English](https://andres-dlt.github.io/?lang=en) · [Perfil de GitHub](https://github.com/Andres-DLT)
+[Ver el panel en español](https://andres-dlt.github.io/?lang=es) · [English](https://andres-dlt.github.io/?lang=en) · [Perfil de GitHub](https://github.com/Andres-DLT) · [English guide](README.en.md)
 
 Aquí se mantiene la portada de **andres-dlt.github.io**. El navegador muestra el título «Laboratorio de Explicaciones Explorables y Repositorios». Si recuerdas el panel como **Nexo** o **Nexus**, este es el repositorio que buscas. Esos nombres sirven como términos de búsqueda.
 
@@ -8,7 +8,7 @@ El catálogo reúne 6 demostraciones destacadas y 16 proyectos adicionales. El [
 
 ## Cómo funciona el buscador
 
-Prueba [una búsqueda de Tinta](https://andres-dlt.github.io/?lang=es&q=tinta). Al cargar la página, el navegador recupera el idioma y el texto de la URL. Compara la consulta con los datos de cada tarjeta y aplica el filtro de categoría. Cuando cambias la selección, actualiza la dirección para que puedas compartir esa vista.
+Prueba [una búsqueda de Tinta](https://andres-dlt.github.io/?lang=es&q=tinta). Al cargar la página, el navegador recupera el idioma y el texto de la URL. El buscador exige que aparezcan todas las palabras y compara los datos de la tarjeta en los dos idiomas, incluidas las tecnologías, sin distinguir mayúsculas ni acentos. Prueba [Yjs Postgres](https://andres-dlt.github.io/?lang=es&q=Yjs%20Postgres) o [paraiso](https://andres-dlt.github.io/?lang=es&q=paraiso). El filtro de categoría se aplica al resultado. Cuando cambias la selección, actualiza la dirección para que puedas compartir esa vista.
 
 El catálogo se mantiene como datos estáticos porque también contiene proyectos con código privado y demos alojadas fuera de GitHub. Esto permite elegir qué mostrar y evita consultar la API de GitHub en cada visita. Al publicar un proyecto nuevo hay que añadir su ficha manualmente.
 
@@ -53,7 +53,7 @@ El tema y el idioma se guardan en el navegador. El parámetro `lang` tiene prior
 | [Ave del Paraíso · Sobel](https://andres-dlt.github.io/?lang=es&q=ave-del-paraiso-sobel) | [Abrir](https://andres-dlt.github.io/ave-del-paraiso-sobel/) | [ave-del-paraiso-sobel](https://github.com/Andres-DLT/ave-del-paraiso-sobel) |
 | [Aplasta Ciudad](https://andres-dlt.github.io/?lang=es&q=aplasta-ciudad) | [Abrir](https://andres-dlt.github.io/aplasta-ciudad/) | [aplasta-ciudad](https://github.com/Andres-DLT/aplasta-ciudad) |
 | [QuantumShield](https://andres-dlt.github.io/?lang=es&q=quantumshield) | [Abrir](https://quantumshield-mu.vercel.app/) | [quantumshield](https://github.com/Andres-DLT/quantumshield) |
-| [Tinta](https://andres-dlt.github.io/?lang=es&q=tinta) | [Abrir](https://tinta-docs.vercel.app) | [tinta](https://github.com/Andres-DLT/tinta) |
+| [Tinta](https://andres-dlt.github.io/?lang=es&q=tinta) | [Abrir](https://tinta-docs.vercel.app/demo) | [tinta](https://github.com/Andres-DLT/tinta) |
 | [URL Shortener](https://andres-dlt.github.io/?lang=es&q=url-shortener) | [Abrir](https://url-shortener-ya5t.onrender.com) | [url-shortener](https://github.com/Andres-DLT/url-shortener) |
 | [TaskFlow](https://andres-dlt.github.io/?lang=es&q=taskflow) | [Abrir](https://taskflow-web-e5dk.onrender.com) | [taskflow](https://github.com/Andres-DLT/taskflow) |
 | [Pulso Mercado](https://andres-dlt.github.io/?lang=es&q=pulso-mercado) | [Abrir](https://pulso-mercado.vercel.app) | [pulso-mercado](https://github.com/Andres-DLT/pulso-mercado) |

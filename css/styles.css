@@ -581,3 +581,10 @@ body {
     transform: none !important;
   }
 }
+
+.result-count {
+  margin: 0.75rem 0;
+  font-size: 0.925rem;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
