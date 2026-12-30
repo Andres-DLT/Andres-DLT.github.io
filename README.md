@@ -6,6 +6,12 @@ Aquí se mantiene la portada de **andres-dlt.github.io**. El navegador muestra e
 
 El catálogo reúne 6 demostraciones destacadas y 16 proyectos adicionales. El [README del perfil](https://github.com/Andres-DLT/Andres-DLT#portfolio) contiene una selección editorial organizada por temas. La web lee su propia lista en [src/i18n.js](src/i18n.js). Crear un repositorio en GitHub no añade una tarjeta automáticamente.
 
+## Cómo funciona el buscador
+
+Prueba [una búsqueda de Tinta](https://andres-dlt.github.io/?lang=es&q=tinta). Al cargar la página, el navegador recupera el idioma y el texto de la URL. Compara la consulta con los datos de cada tarjeta y aplica el filtro de categoría. Cuando cambias la selección, actualiza la dirección para que puedas compartir esa vista.
+
+El catálogo se mantiene como datos estáticos porque también contiene proyectos con código privado y demos alojadas fuera de GitHub. Esto permite elegir qué mostrar y evita consultar la API de GitHub en cada visita. Al publicar un proyecto nuevo hay que añadir su ficha manualmente.
+
 ## Alcance del portafolio
 
 Los 22 proyectos del catálogo incluyen 21 proyectos técnicos y Hafek. El [perfil de GitHub](https://github.com/Andres-DLT/Andres-DLT) y este panel son los otros dos proyectos propios. Se cuentan por separado para evitar que la portada se enlace a sí misma como demostración.
