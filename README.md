@@ -6,6 +6,17 @@ Aquí se mantiene la portada de **andres-dlt.github.io**. El navegador muestra e
 
 El catálogo reúne 6 demostraciones destacadas y 16 proyectos adicionales. El [README del perfil](https://github.com/Andres-DLT/Andres-DLT#portfolio) contiene una selección editorial organizada por temas. La web lee su propia lista en [src/i18n.js](src/i18n.js). Crear un repositorio en GitHub no añade una tarjeta automáticamente.
 
+## Alcance del portafolio
+
+Los 22 proyectos del catálogo incluyen 21 proyectos técnicos y Hafek. El [perfil de GitHub](https://github.com/Andres-DLT/Andres-DLT) y este panel son los otros dos proyectos propios. Se cuentan por separado para evitar que la portada se enlace a sí misma como demostración.
+
+| Quiero cambiar | Dónde editar |
+| --- | --- |
+| Tarjeta, enlace o traducción | [Catálogos y textos](src/i18n.js) |
+| Búsqueda, filtros o idioma | [Lógica de la portada](src/app.js) |
+| Vista previa al compartir | [Metadatos](index.html) e [imágenes](assets/) |
+| Tabla que aparece en GitHub | [README del perfil](https://github.com/Andres-DLT/Andres-DLT#portfolio) |
+
 ## Encontrar y compartir un proyecto
 
 Escribe el nombre del repositorio en el buscador. Para quitar un filtro de categoría, elige **Todos**. Copia la dirección del navegador para conservar el idioma, la categoría y la búsqueda.
@@ -45,7 +56,7 @@ El tema y el idioma se guardan en el navegador. El parámetro `lang` tiene prior
 | [TCTSRK](https://andres-dlt.github.io/?lang=es&q=tctsrk) | [Abrir](https://tctsrk.andresdlt.chatgpt.site) | [tctsrk](https://github.com/Andres-DLT/tctsrk) |
 | [Online Store](https://andres-dlt.github.io/?lang=es&q=online-store) | [Abrir](https://online-store-nine-topaz.vercel.app) | [online-store](https://github.com/Andres-DLT/online-store) |
 
-Hafek es el nuevo nombre de Certare. Su código se mantiene en un repositorio privado. La ruta [hafek/](hafek/) redirige al sitio oficial de la consultora tecnológica especializada en integración de inteligencia artificial. Los formularios se mantienen únicamente en Firebase Hosting.
+El código de Hafek se mantiene en un repositorio privado. La ficha pública enlaza directamente al sitio en el idioma elegido. La ruta [hafek/](hafek/) redirige al sitio oficial de la consultora tecnológica especializada en integración de inteligencia artificial. Los formularios se mantienen únicamente en Firebase Hosting.
 
 ## Ejecutar y verificar
 
@@ -61,7 +72,7 @@ La integración continua ejecuta `npm test` con Node.js 22 en Ubuntu. Puedes eje
 
 ## Actualizar el catálogo
 
-1. Edita [src/i18n.js](src/i18n.js). Añade un identificador único a `DEMO_CATALOG` o `REPO_CATALOG`. Revisa la categoría y los enlaces. Para una demo destacada incluye la imagen en [assets/](assets/).
+1. Edita [src/i18n.js](src/i18n.js). Añade un identificador único a `DEMO_CATALOG` o `REPO_CATALOG`. Revisa la categoría y los enlaces. En la ficha privada de Hafek conserva `privateSource: true` y omite `repoUrl` para que no aparezca un botón de código sin acceso. Para una demo destacada incluye la imagen en [assets/](assets/).
 2. Completa el mismo identificador en español e inglés dentro de `demos` o `repos`. Para una destacada revisa también la etiqueta técnica en [src/app.js](src/app.js).
 3. Ajusta los recuentos del encabezado, filtros, buscador y pie en ambos idiomas. Revisa [index.html](index.html), los estilos de [css/styles.css](css/styles.css) y los totales de [la auditoría](test/audit.test.mjs).
 4. Actualiza este directorio y la tabla del perfil. Añade al README del nuevo proyecto un enlace al panel con `?lang=es&q=identificador`. Comprueba las URL sin sesión iniciada, especialmente si el código es privado.
